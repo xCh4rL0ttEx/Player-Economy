@@ -1,0 +1,47 @@
+# How money looks, like $1,250.00
+symbol: "$"
+name-singular: "Dollar"
+name-plural: "Dollars"
+decimals: 2
+
+# Money new players start with
+starting-balance: 100
+
+# Highest balance anyone can have, 0 for no limit
+max-balance: 0
+
+# Smallest amount for /pay
+min-pay: 1
+
+# Players on each page of /baltop
+baltop-per-page: 10
+
+# How often balances are saved, in seconds (they're also saved on shutdown)
+save-seconds: 60
+
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Economy</white><dark_gray>]</dark_gray>"
+
+# You can use: <player> <amount> <balance> <page> <pages> <place>
+messages:
+  balance: "Balance: <white><amount></white>"
+  balance-other: "<white><player></white>'s balance: <white><amount></white>"
+  paid: "You sent <white><amount></white> to <white><player></white>."
+  received: "<white><player></white> sent you <white><amount></white>."
+  baltop-header: "Richest players (page <page> of <pages>):"
+  baltop-line: "<dark_gray><place>.</dark_gray> <white><player></white> <amount>"
+  baltop-total: "Server total: <white><amount></white>"
+  baltop-none: "Nobody has any money yet."
+  given: "Gave <white><amount></white> to <white><player></white>. Balance: <white><balance></white>"
+  taken: "Took <white><amount></white> from <white><player></white>. Balance: <white><balance></white>"
+  set: "Set <white><player></white>'s balance to <white><amount></white>."
+  not-enough: "You don't have <white><amount></white>."
+  they-dont-have: "<white><player></white> only has <white><balance></white>."
+  too-low: "The smallest payment is <white><amount></white>."
+  too-much: "That would put <white><player></white> over the max balance."
+  self: "You can't pay yourself."
+  no-player: "No player found called <white><player></white>."
+  bad-amount: "That's not a valid amount. Try 500, 2.5k or 1m."
+  no-permission: "You can't use that."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."

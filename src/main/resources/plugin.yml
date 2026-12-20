@@ -1,0 +1,52 @@
+name: PlayerEconomy
+prefix: Economy
+version: "${version}"
+main: info.xcharlottex.playereconomy.PlayerEconomy
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Simple server money that other plugins can use through Vault
+depend: [Vault]
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  balance:
+    description: Check your balance, or someone else's
+    usage: /balance [player]
+    aliases: [bal, money]
+    permission: economy.balance
+  pay:
+    description: Send money to a player
+    usage: /pay <player> <amount>
+    permission: economy.pay
+  baltop:
+    description: The richest players
+    usage: /baltop [page]
+    aliases: [balancetop, richest]
+    permission: economy.baltop
+  eco:
+    description: Admin money commands
+    usage: |
+      /eco give <player> <amount>
+      /eco take <player> <amount>
+      /eco set <player> <amount>
+      /eco reset <player>
+      /eco reload
+    aliases: [economy]
+    permission: economy.admin
+permissions:
+  economy.balance:
+    description: Check your own balance
+    default: true
+  economy.balance.others:
+    description: Check other players' balances
+    default: true
+  economy.pay:
+    description: Send money to players
+    default: true
+  economy.baltop:
+    description: See the richest players
+    default: true
+  economy.admin:
+    description: Use /eco
+    default: op
